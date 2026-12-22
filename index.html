@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yasmin Furniture</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f3ed;
+            color: #333;
+        }
+
+        header {
+            background-color: #4b2e20;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            background-color: #6b422c;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background-color: #d8b99c;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #3e261a;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #4b2e20;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        section {
+            padding: 35px 20px;
+            text-align: center;
+        }
+
+        .furniture-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 230px;
+            padding: 18px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px #cccccc;
+        }
+
+        .card h3 {
+            color: #6b422c;
+        }
+
+        .card p {
+            line-height: 1.5;
+        }
+
+        .timing {
+            background-color: #ead8c5;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #4b2e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .hero h2 {
+                font-size: 27px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>YASMIN FURNITURE</h1>
+        <p>Your Home, Our Beautiful Furniture!</p>
+    </header>
+
+    <!-- NAVIGATION MENU -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#furniture">Furniture</a>
+        <a href="#timing">Shop Timings</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <h2>Make Your Home Beautiful!</h2>
+        <p>
+            Discover stylish, comfortable and quality furniture
+            for every corner of your home.
+        </p>
+        <a href="#furniture" class="button">Explore Furniture</a>
+        <a href="#contact" class="button">Contact Us</a>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <h2>About Yasmin Furniture</h2>
+        <p>
+            Welcome to Yasmin Furniture! We offer a variety of
+            furniture for homes and offices. Our collection combines
+            style, comfort and useful designs to make your spaces
+            beautiful and welcoming.
+        </p>
+    </section>
+
+    <!-- FURNITURE COLLECTION SECTION -->
+    <section id="furniture">
+        <h2>Our Furniture Collection</h2>
+        <p>Choose the perfect furniture for your space.</p>
+
+        <div class="furniture-container">
+
+            <div class="card">
+                <h3>Sofa Sets</h3>
+                <p>
+                    Comfortable and stylish sofas for your living room.
+                    Available in different designs and sizes.
+                </p>
+                <b>Speciality:</b>
+                <p>Comfortable seating and attractive designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Dining Tables</h3>
+                <p>
+                    Beautiful dining tables for family meals
+                    and special occasions.
+                </p>
+                <b>Speciality:</b>
+                <p>Strong designs and family-friendly seating.</p>
+            </div>
+
+            <div class="card">
+                <h3>Beds</h3>
+                <p>
+                    Modern and classic beds designed to make
+                    your bedroom comfortable.
+                </p>
+                <b>Speciality:</b>
+                <p>Comfortable and practical bedroom designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Wardrobes</h3>
+                <p>
+                    Spacious wardrobes to organize clothes
+                    and personal belongings.
+                </p>
+                <b>Speciality:</b>
+                <p>Useful storage and space-saving designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Office Furniture</h3>
+                <p>
+                    Office tables and chairs for comfortable
+                    working and studying.
+                </p>
+                <b>Speciality:</b>
+                <p>Practical designs for workspaces.</p>
+            </div>
+
+            <div class="card">
+                <h3>Study Tables</h3>
+                <p>
+                    Simple and useful study tables for students
+                    and home offices.
+                </p>
+                <b>Speciality:</b>
+                <p>Organized study space and convenient storage.</p>
+            </div>
+
+            <div class="card">
+                <h3>TV Units</h3>
+                <p>
+                    Modern TV stands and entertainment units
+                    for your living room.
+                </p>
+                <b>Speciality:</b>
+                <p>Neat appearance and useful storage.</p>
+            </div>
+
+            <div class="card">
+                <h3>Bookshelves</h3>
+                <p>
+                    Beautiful shelves to arrange books,
+                    decorations and other items.
+                </p>
+                <b>Speciality:</b>
+                <p>Easy organization and space management.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SHOP TIMINGS SECTION -->
+    <section id="timing" class="timing">
+        <h2>Shop Opening & Closing Time</h2>
+        <p><b>Monday to Saturday:</b> 9:00 AM – 9:00 PM</p>
+        <p><b>Sunday:</b> 10:00 AM – 6:00 PM</p>
+        <p><b>Shop Status:</b> Add holiday details here.</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2>Contact Yasmin Furniture</h2>
+        <p><b>Address:</b> Add your shop address here.</p>
+        <p><b>Phone:</b> Add your contact number here.</p>
+        <p><b>Email:</b> Add your email address here.</p>
+        <p>Visit our shop and discover your favourite furniture!</p>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer>
+        <p>&copy; 2027 Yasmin Furniture. All Rights Reserved.</p>
+        <p>Making Every Home Beautiful!</p>
+    </footer>
+
+</body>
+</html>
